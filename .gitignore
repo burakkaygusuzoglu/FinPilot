@@ -1,0 +1,222 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================
+# Virtual Environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+!.env.example
+secrets.json
+config.local.json
+*.key
+*.pem
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+debug.log
+error.log
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Local Outputs
+# =========================
+outputs/
+runs/
+results/
+checkpoints/
+artifacts/
+tmp/
+temp/
+
+# =========================
+# Data
+# Keep folder structure, ignore real datasets
+# =========================
+data/raw/*
+data/processed/*
+data/external/*
+data/interim/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/external/.gitkeep
+!data/interim/.gitkeep
+
+# =========================
+# Training Outputs - V2
+# =========================
+training/outputs/
+training/checkpoints/
+training/runs/
+training/logs/
+trainer_state.json
+training_args.bin
+
+# LoRA / QLoRA adapters
+adapters/
+lora_adapters/
+finetuned_adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# =========================
+# Hugging Face / Transformers Cache
+# =========================
+.cache/
+hf_cache/
+huggingface_cache/
+transformers_cache/
+datasets_cache/
+
+# =========================
+# Model Files
+# Do not push large local models to GitHub
+# =========================
+models/
+local_models/
+*.gguf
+*.onnx
+*.tflite
+*.mlmodel
+
+# =========================
+# Ollama
+# =========================
+ollama/models/
+Modelfile.local
+
+# =========================
+# RAG / Vector DB - V3
+# =========================
+vector_db/
+chroma_db/
+chroma/
+faiss_index/
+*.faiss
+*.index
+*.pkl
+*.pickle
+
+# Uploaded PDFs / reports for RAG
+documents/
+reports/
+uploads/
+pdfs/
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.csv
+
+# Keep example files if needed
+!examples/*.md
+!examples/*.json
+!examples/*.jsonl
+!examples/*.csv
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# =========================
+# Package Managers
+# =========================
+pip-wheel-metadata/
+poetry.lock
+Pipfile.lock
+
+# =========================
+# Node / Frontend if added later
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+.next/
+dist/
+build/
+
+# =========================
+# Docker
+# =========================
+.docker/
+docker-compose.override.yml
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.tmp
+*.old
+*.zip
+*.rar
+*.7z
